@@ -1,0 +1,16 @@
+spring:
+  data:
+    mongodb:
+      uri: "mongodb://root:example@localhost:27017/local"
+  webflux:
+    format:
+      date: dd/MM/yyyy
+
+logging:
+  level:
+    org:
+      springframework:
+        data:
+          mongodb:
+            core:
+              ReactiveMongoTemplate: DEBUG
