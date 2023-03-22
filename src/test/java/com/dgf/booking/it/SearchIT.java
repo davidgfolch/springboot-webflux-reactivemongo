@@ -1,8 +1,8 @@
 package com.dgf.booking.it;
 
-import com.dgf.booking.api.SearchInitHandler;
-import com.dgf.booking.api.SearchResHandler;
-import com.dgf.booking.dao.SearchDao;
+import com.dgf.booking.port.api.SearchInitHandler;
+import com.dgf.booking.port.api.SearchResHandler;
+import com.dgf.booking.connector.mongo.SearchDao;
 import org.junit.jupiter.api.*;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;

@@ -1,4 +1,4 @@
-package com.dgf.booking.api;
+package com.dgf.booking.port.api;
 
 import com.dgf.booking.model.DateRange;
 import com.dgf.booking.model.Search;

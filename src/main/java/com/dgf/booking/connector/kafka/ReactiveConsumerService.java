@@ -1,7 +1,7 @@
 package com.dgf.booking.connector.kafka;
 
-import com.dgf.booking.dao.SearchDao;
-import com.dgf.booking.dao.model.SearchDaoDto;
+import com.dgf.booking.connector.mongo.SearchDao;
+import com.dgf.booking.connector.mongo.model.SearchDaoDto;
 import com.dgf.booking.model.Search;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

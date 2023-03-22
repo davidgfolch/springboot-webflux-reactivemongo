@@ -1,8 +1,8 @@
 package com.dgf.booking.usecase;
 
 import com.dgf.booking.connector.kafka.ReactiveProducerService;
-import com.dgf.booking.dao.SearchDao;
-import com.dgf.booking.dao.model.SearchDaoDto;
+import com.dgf.booking.connector.mongo.SearchDao;
+import com.dgf.booking.connector.mongo.model.SearchDaoDto;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.InjectMocks;

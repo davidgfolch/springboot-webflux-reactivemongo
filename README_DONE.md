@@ -1,6 +1,6 @@
 # Decision logs
 
-Reactive n-layer architecture with:
+Reactive n-layer clean architecture (hexagonal style) with:
 - Java 17
 - SpringBoot 3
 - WebFlux

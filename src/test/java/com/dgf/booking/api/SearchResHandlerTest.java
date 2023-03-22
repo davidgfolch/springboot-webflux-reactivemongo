@@ -1,7 +1,8 @@
 package com.dgf.booking.api;
 
-import com.dgf.booking.api.SearchInitHandler.Request;
-import com.dgf.booking.api.SearchResHandler.Response;
+import com.dgf.booking.port.api.SearchInitHandler.Request;
+import com.dgf.booking.port.api.SearchResHandler;
+import com.dgf.booking.port.api.SearchResHandler.Response;
 import com.dgf.booking.usecase.SearchUC;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

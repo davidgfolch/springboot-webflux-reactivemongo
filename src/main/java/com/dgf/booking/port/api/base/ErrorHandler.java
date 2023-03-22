@@ -1,4 +1,4 @@
-package com.dgf.booking.api.base;
+package com.dgf.booking.port.api.base;
 
 import jakarta.validation.ConstraintViolation;
 import jakarta.validation.ConstraintViolationException;

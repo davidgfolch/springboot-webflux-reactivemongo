@@ -1,4 +1,4 @@
-package com.dgf.booking.dao.model;
+package com.dgf.booking.connector.mongo.model;
 
 import com.dgf.booking.model.DateRange;
 import com.dgf.booking.model.Search;

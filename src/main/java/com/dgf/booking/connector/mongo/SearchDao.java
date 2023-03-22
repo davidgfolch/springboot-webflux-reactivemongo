@@ -1,6 +1,6 @@
-package com.dgf.booking.dao;
+package com.dgf.booking.connector.mongo;
 
-import com.dgf.booking.dao.model.SearchDaoDto;
+import com.dgf.booking.connector.mongo.model.SearchDaoDto;
 import org.apache.kafka.common.Uuid;
 import org.springframework.context.annotation.Profile;
 import org.springframework.data.repository.reactive.ReactiveSortingRepository;

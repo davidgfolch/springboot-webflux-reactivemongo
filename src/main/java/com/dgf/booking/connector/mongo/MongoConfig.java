@@ -1,4 +1,4 @@
-package com.dgf.booking.dao;
+package com.dgf.booking.connector.mongo;
 
 import org.springframework.context.annotation.Configuration;
 import org.springframework.data.mongodb.repository.config.EnableReactiveMongoRepositories;

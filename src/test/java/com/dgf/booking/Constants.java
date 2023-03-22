@@ -1,6 +1,6 @@
 package com.dgf.booking;
 
-import com.dgf.booking.api.SearchInitHandler;
+import com.dgf.booking.port.api.SearchInitHandler;
 import com.dgf.booking.model.DateRange;
 import com.dgf.booking.model.Search;
 import org.apache.kafka.common.Uuid;
