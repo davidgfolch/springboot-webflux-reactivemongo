@@ -1,8 +1,13 @@
-// db.createUser(
-//     {
-//         user: 'rwUser',
-//         pwd: 'example',
-//         roles: [{ role: 'readWrite', db: 'local' }]
-//     },
-// );
-db.createCollection('users');
+db.createCollection('search');
+db.createUser(
+    {
+        user: "root",
+        pwd: "example",
+        roles: [
+            {
+                role: "readWrite",
+                db: "test"
+            }
+        ]
+    }
+);

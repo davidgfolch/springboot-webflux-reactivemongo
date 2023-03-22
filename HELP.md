@@ -9,7 +9,6 @@ For further reference, please consider the following sections:
 * [Spring Reactive Web](https://docs.spring.io/spring-boot/docs/3.0.4/reference/htmlsingle/#web.reactive)
 * [Springdoc-openapi V2](https://springdoc.org/v2/)
 * [Spring Data Reactive MongoDB](https://docs.spring.io/spring-boot/docs/3.0.4/reference/htmlsingle/#data.nosql.mongodb)
-* [Spring Shell](https://spring.io/projects/spring-shell)
 * [Validation](https://docs.spring.io/spring-boot/docs/3.0.4/reference/htmlsingle/#io.validation)
 
 ### Guides
