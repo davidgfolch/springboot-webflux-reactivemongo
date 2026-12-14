@@ -1,7 +1,7 @@
 User Management
 ========================
 
-Currently in Lookiero, we need to implement a service for customer registration. From business they have given us the following use cases:
+We need to implement a service for customer registration. From business they have given us the following use cases:
 
 # Use cases
 
